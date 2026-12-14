@@ -43,7 +43,7 @@
 
 **Verdict: Escalate** (request a block) if this IP appears in an alert on my organisation's systems.
 
-![Case 2](abuseipdb-tor-exit.png)
+![Case 2](abuseipdb-tor.png)
 
 ## Case 3: A hosting IP with recent reports (204.76.203.38)
 
